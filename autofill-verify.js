@@ -125,7 +125,7 @@
         modal.appendChild(content);
 
         var closeBtn = document.createElement('button');
-        closeBtn.innerHTML = '×';
+        closeBtn.innerHTML = 'x';
         closeBtn.style.position = 'absolute';
         closeBtn.style.top = '5px';
         closeBtn.style.right = '10px';
