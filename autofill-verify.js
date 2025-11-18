@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Autofill Option Inspector (Menu Command) - OSINT Style
+// @name         Autofill Verify & Inspect - OSINT Style
 // @namespace    http://tampermonkey.net/
 // @version      2.9
 // @description  FINAL: Uses OSINT formatting and positions the popup in the top-right corner, with updated title.
