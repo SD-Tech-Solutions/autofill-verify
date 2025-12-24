@@ -61,4 +61,4 @@ The script uses a structured `<p>` tag layout with aggressive inline resets to c
 This project is open-source. Feel free to modify and adapt it for your own research tools.
 
 ---
-*Created by Kyle — [menu.thekylestyle.com](https://menu.thekylestyle.com)*
+*Created by Kyle @ [SD Tech Solutions](https://sd-tech-solutions.com)*
